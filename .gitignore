@@ -1,0 +1,15 @@
+# Builds
+FoodQuest-PC/
+*.zip
+*.ipa
+# Python
+__pycache__/
+*.pyc
+altinstall/__pycache__/
+# Node/Electron
+node_modules/
+# OS
+.DS_Store
+Thumbs.db
+# Local AI tooling
+.codex/
